@@ -6,6 +6,8 @@
 
 在线使用：https://pmgmpnjt4q-afk.github.io/Stronghold-protocol-emoji-imitation/
 
+作者：[@pmgmpnjt4q-afk](https://github.com/pmgmpnjt4q-afk)
+
 整个应用是一个单文件 `index.html`（组件数据和字形都内嵌在里面），下载后双击也能离线使用。手机上可以「添加到主屏幕」。
 
 ---
@@ -15,6 +17,8 @@
 A builder for glowing teal, CRT-style neon emoji (inspired by Stronghold Protocol's emoji). Pick an outline, eyes, mouth, hands and decorations, drag them into place, randomize by mood, make a whole set of 25 moods in one go, and save as PNG / JPG / WebP / SVG / ZIP. The interface is in Chinese and English — switch with the button at the top right (bottom bar on phones), or open with `?lang=en`.
 
 Live: https://pmgmpnjt4q-afk.github.io/Stronghold-protocol-emoji-imitation/?lang=en
+
+Author: [@pmgmpnjt4q-afk](https://github.com/pmgmpnjt4q-afk)
 
 The whole app is a single `index.html` (component data and glyphs are embedded), so you can also download it and open it offline. On a phone, use "Add to Home Screen".
 
