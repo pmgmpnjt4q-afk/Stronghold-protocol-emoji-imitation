@@ -1,8 +1,10 @@
+<p align="center"><img src="images/cover.png" alt="卫戍协议表情模拟器 · Stronghold Protocol" width="100%"></p>
+
 # 表情拼装台 · Emoji Builder
 
 **中文** | [English](#english)
 
-青绿色霓虹 CRT 风格的表情拼装工具（仿卫戍协议表情）：选外轮廓、眼睛、嘴巴、手和装饰，拖动摆放，按情绪随机，一次生成整套表情，保存 PNG / JPG / WebP / SVG / ZIP。界面支持中文和英文，右上角（手机在底部）可以切换。
+仿卫戍协议表情生成器-左手和假想敌：丛都说好的小工具。选外轮廓、眼睛、嘴巴、手和装饰，拖动摆放，按情绪随机，一次生成整套表情，保存 PNG / JPG / WebP / SVG / ZIP。界面支持中文和英文，右上角（手机在底部）可以切换。
 
 在线使用：https://pmgmpnjt4q-afk.github.io/Stronghold-protocol-emoji-imitation/
 
@@ -14,7 +16,7 @@
 
 ## English
 
-A builder for glowing teal, CRT-style neon emoji (inspired by Stronghold Protocol's emoji). Pick an outline, eyes, mouth, hands and decorations, drag them into place, randomize by mood, make a whole set of 25 moods in one go, and save as PNG / JPG / WebP / SVG / ZIP. The interface is in Chinese and English — switch with the button at the top right (bottom bar on phones), or open with `?lang=en`.
+Stronghold Protocol Emoji Generator (fan-made) – Left Hand & OpFor: the little tool even Cong says is great. Pick an outline, eyes, mouth, hands and decorations, drag them into place, randomize by mood, make a whole set of 25 moods in one go, and save as PNG / JPG / WebP / SVG / ZIP. The interface is in Chinese and English — switch with the button at the top right (bottom bar on phones), or open with `?lang=en`.
 
 Live: https://pmgmpnjt4q-afk.github.io/Stronghold-protocol-emoji-imitation/?lang=en
 
