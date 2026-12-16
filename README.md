@@ -16,7 +16,7 @@
 
 ## English
 
-Stronghold Protocol Emoji Generator (fan-made) – the little tool that both Tytus Topola the Left-hand Knight and OpFor: Thicket approve of. Pick an outline, eyes, mouth, hands and decorations, drag them into place, randomize by mood, make a whole set of 25 moods in one go, and save as PNG / JPG / WebP / SVG / ZIP. The interface is in Chinese and English — switch with the button at the top right (bottom bar on phones), or open with `?lang=en`.
+Stronghold Protocol Emoji Generator (fan-made) – the little tool that both Tytus Topola the Left-hand Knight and OpFor approve of. Pick an outline, eyes, mouth, hands and decorations, drag them into place, randomize by mood, make a whole set of 25 moods in one go, and save as PNG / JPG / WebP / SVG / ZIP. The interface is in Chinese and English — switch with the button at the top right (bottom bar on phones), or open with `?lang=en`.
 
 Live: https://pmgmpnjt4q-afk.github.io/Stronghold-protocol-emoji-imitation/?lang=en
 
