@@ -10,8 +10,6 @@
 
 作者：[@pmgmpnjt4q-afk](https://github.com/pmgmpnjt4q-afk)
 
-整个应用是一个单文件 `index.html`（组件数据和字形都内嵌在里面），下载后双击也能离线使用。手机上可以「添加到主屏幕」。
-
 ---
 
 ## English
@@ -21,7 +19,5 @@ Stronghold Protocol Emoji Generator (fan-made) – the little tool that both Tyt
 Live: https://pmgmpnjt4q-afk.github.io/Stronghold-protocol-emoji-imitation/?lang=en
 
 Author: [@pmgmpnjt4q-afk](https://github.com/pmgmpnjt4q-afk)
-
-The whole app is a single `index.html` (component data and glyphs are embedded), so you can also download it and open it offline. On a phone, use "Add to Home Screen".
 
 Features: mood-based random (25 moods), lock layers and randomize the rest, undo / redo and autosave, search with recent and favourites, share codes and links, full-set ZIP export, size presets for WeChat, Telegram, Discord and LINE.
